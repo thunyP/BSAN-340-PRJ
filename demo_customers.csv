@@ -1,0 +1,601 @@
+customer_id,age,tenure_months,region,channel,marketing_spend,promotion,satisfaction,sales,churn,feedback
+C0001,20,26.7,West,Social,77.93,1,4.1,249.59,1,Good value for the money. Easy checkout and great value.
+C0002,61,10.7,East,Email,85.85,0,4.0,215.73,0,Good value for the money.
+C0003,25,72.0,South,Email,57.39,0,3.0,254.49,0,Support never answered my email.
+C0004,47,4.5,West,Email,84.91,0,4.2,204.16,0,Excellent experience from start to finish. Customer support was friendly and quick to help.
+C0005,29,43.4,East,Referral,119.92,0,4.9,379.72,0,The app is easy to use and checkout was smooth.
+C0006,59,20.3,Central,Search,102.36,0,3.9,253.05,1,The order arrived as expected. Great prices and the order arrived early.
+C0007,52,38.8,South,Search,89.33,0,2.4,261.42,0,Helpful staff answered every question.
+C0008,53,18.3,East,Email,60.41,1,2.3,223.54,1,Prices are similar to other stores. Helpful staff answered every question.
+C0009,56,23.0,East,Email,124.77,0,4.5,303.87,1,Too expensive for what you get. Support never answered my email.
+C0010,69,21.5,West,Email,142.19,0,4.2,298.59,0,The app is easy to use and checkout was smooth. Reliable service and a good selection.
+C0011,43,28.8,West,Search,97.45,1,4.2,282.18,0,Great prices and the order arrived early. Easy checkout and great value.
+C0012,48,24.6,East,Search,79.99,0,4.0,189.0,0,I am disappointed with the quality. The website is confusing and slow.
+C0013,39,8.0,South,Search,127.34,1,3.2,332.76,0,Wrong item was delivered.
+C0014,63,22.2,West,Email,115.02,0,3.8,303.25,0,Customer support was friendly and quick to help. Good value for the money.
+C0015,21,36.5,South,Social,61.06,0,3.8,235.7,1,Good value for the money.
+C0016,20,72.0,East,Email,28.78,0,2.7,275.57,0,Prices are similar to other stores.
+C0017,57,9.1,West,Search,96.9,1,3.0,218.54,1,The item broke after one week.
+C0018,49,15.3,East,Search,38.06,0,4.8,165.77,0,Customer support was friendly and quick to help. Customer support was friendly and quick to help.
+C0019,54,12.2,East,Email,94.24,1,2.6,224.37,1,"The item broke after one week. Love the product quality, will order again."
+C0020,42,13.2,West,Email,77.73,0,4.4,217.92,0,"Easy checkout and great value. Terrible experience, I want a refund."
+C0021,70,9.7,East,Email,112.28,1,3.0,259.25,0,"Product is okay, nothing special."
+C0022,66,30.6,South,Search,82.85,0,1.9,231.22,1,Excellent experience from start to finish. Customer support took too long to respond.
+C0023,32,30.9,West,Social,94.44,0,2.7,251.94,1,Helpful staff answered every question.
+C0024,43,68.0,East,Email,60.64,0,3.2,272.88,0,Customer support was friendly and quick to help. The app is easy to use and checkout was smooth.
+C0025,45,44.9,West,Email,55.42,0,2.9,244.72,0,"Product quality could improve. Love the product quality, will order again."
+C0026,69,18.8,West,Search,120.6,1,3.0,266.1,0,The selection is fine.
+C0027,43,14.5,Central,Search,120.04,0,3.8,239.35,1,Average experience overall. Packaging was neat and delivery was on time.
+C0028,39,11.4,Central,Referral,92.51,1,3.7,249.04,0,Customer support was friendly and quick to help. Helpful staff answered every question.
+C0029,40,31.7,South,Search,70.98,0,4.2,269.29,0,Great prices and the order arrived early. The app is easy to use and checkout was smooth.
+C0030,47,32.2,East,Referral,38.62,0,2.8,193.67,1,Reliable service and a good selection.
+C0031,50,16.5,West,Email,61.8,0,3.8,160.68,0,Packaging was neat and delivery was on time.
+C0032,48,31.5,Central,Email,61.73,1,2.7,252.96,1,The website is confusing and slow.
+C0033,50,10.2,West,Search,102.53,1,2.8,206.15,1,"Love the product quality, will order again. I am disappointed with the quality."
+C0034,49,27.7,West,Search,99.19,0,4.1,338.62,0,Prices are similar to other stores. Customer support was friendly and quick to help.
+C0035,58,22.8,East,Social,111.8,0,2.7,275.17,1,Easy checkout and great value.
+C0036,66,3.3,Central,Social,80.18,0,4.9,188.82,1,Good value for the money. Easy checkout and great value.
+C0037,65,20.3,East,Email,95.9,1,3.6,256.61,0,Reliable service and a good selection.
+C0038,46,25.2,East,Social,71.91,0,3.2,232.62,1,Product quality could improve.
+C0039,45,34.1,West,Search,113.77,0,2.4,307.72,0,"Love the product quality, will order again."
+C0040,38,12.6,West,Email,79.4,1,4.6,226.55,1,Helpful staff answered every question. Fast delivery and helpful service.
+C0041,56,70.1,East,Search,94.41,1,3.3,376.27,0,Customer support was friendly and quick to help.
+C0042,40,49.2,Central,Email,122.94,0,3.4,325.44,0,Excellent experience from start to finish.
+C0043,55,31.5,West,Social,109.05,0,2.5,292.45,1,The app is easy to use and checkout was smooth. Excellent experience from start to finish.
+C0044,55,40.9,Central,Social,46.17,0,3.8,184.17,0,Packaging was neat and delivery was on time. Delivery was late and the box was damaged.
+C0045,46,26.1,East,Email,97.12,0,3.5,279.2,1,Reliable service and a good selection. Customer support was friendly and quick to help.
+C0046,70,8.4,East,Search,116.04,1,4.7,286.74,0,Easy checkout and great value.
+C0047,31,18.3,East,Referral,94.86,1,3.1,251.96,1,Fast delivery and helpful service. Easy checkout and great value.
+C0048,44,18.0,Central,Referral,97.88,1,4.2,297.0,1,Fast delivery and helpful service.
+C0049,41,54.4,West,Social,30.91,0,2.0,211.93,1,I have not contacted customer support yet.
+C0050,20,28.8,Central,Email,57.29,1,2.5,189.78,0,Product quality could improve.
+C0051,37,32.2,Central,Email,64.53,0,3.4,216.78,1,Packaging was neat and delivery was on time.
+C0052,37,7.4,South,Search,65.9,0,2.7,188.86,1,Product quality could improve. Good value for the money.
+C0053,63,33.5,East,Social,118.94,1,2.6,317.17,1,Reliable service and a good selection.
+C0054,33,19.5,South,Referral,63.17,0,3.3,266.87,0,Too expensive for what you get.
+C0055,50,49.0,West,Search,44.12,0,4.4,221.07,0,Average experience overall. Great prices and the order arrived early.
+C0056,32,32.2,Central,Social,89.93,1,2.6,272.75,1,Shipping costs were higher than expected. Helpful staff answered every question.
+C0057,50,13.3,South,Social,110.7,1,2.3,276.41,1,Fast delivery and helpful service.
+C0058,22,43.6,Central,Social,75.24,0,4.1,316.67,0,The selection is fine.
+C0059,32,18.1,Central,Email,67.34,0,3.6,171.11,1,The order arrived as expected.
+C0060,18,10.4,South,Search,86.46,0,3.8,217.26,1,"Love the product quality, will order again. Excellent experience from start to finish."
+C0061,41,44.6,Central,Search,44.62,0,5.0,231.52,0,Reliable service and a good selection. Helpful staff answered every question.
+C0062,42,14.9,Central,Email,64.9,0,4.4,168.99,1,"Product is okay, nothing special. The app is easy to use and checkout was smooth."
+C0063,64,66.2,South,Email,59.85,1,5.0,294.33,0,"Love the product quality, will order again. Customer support was friendly and quick to help."
+C0064,63,19.3,East,Referral,84.86,1,3.1,233.32,1,Shipping costs were higher than expected.
+C0065,28,27.5,Central,Search,72.31,1,3.1,235.83,0,The selection is fine. I am disappointed with the quality.
+C0066,65,44.2,South,Email,76.01,0,3.9,298.86,1,Wrong item was delivered. Easy checkout and great value.
+C0067,41,12.8,Central,Search,73.57,1,3.7,239.91,1,Good value for the money.
+C0068,34,6.2,Central,Search,93.93,0,3.1,202.65,1,"Checkout kept failing, very frustrating. Customer support was friendly and quick to help."
+C0069,68,19.1,East,Search,67.0,1,2.9,232.32,1,Delivery took about a week. Support never answered my email.
+C0070,54,58.8,East,Social,100.54,0,2.2,345.32,0,"Terrible experience, I want a refund."
+C0071,30,22.1,Central,Social,83.52,1,5.0,246.89,1,Delivery took about a week.
+C0072,34,41.9,Central,Referral,53.55,0,3.5,235.26,0,Reliable service and a good selection.
+C0073,27,45.2,East,Email,84.42,1,2.3,268.6,0,Shipping costs were higher than expected. Shipping costs were higher than expected.
+C0074,18,65.0,South,Email,47.54,1,2.8,315.94,1,Packaging was neat and delivery was on time. Shipping costs were higher than expected.
+C0075,25,41.3,Central,Search,121.25,0,1.9,351.74,0,Fast delivery and helpful service. Shipping costs were higher than expected.
+C0076,31,27.7,South,Referral,52.99,1,3.3,214.79,1,Wrong item was delivered.
+C0077,60,13.6,West,Referral,96.8,1,3.5,287.91,0,Packaging was neat and delivery was on time. Customer support was friendly and quick to help.
+C0078,53,1.0,West,Search,74.14,1,3.4,213.58,1,Great prices and the order arrived early. Very happy with my purchase.
+C0079,68,62.3,South,Email,82.09,0,4.1,324.22,0,The order arrived as expected.
+C0080,31,35.7,Central,Search,87.9,1,3.5,260.9,1,Delivery took about a week. Packaging was neat and delivery was on time.
+C0081,56,44.6,West,Search,91.23,0,2.2,326.51,1,Checkout works but has a few extra steps. The app is easy to use and checkout was smooth.
+C0082,19,33.1,East,Search,87.15,1,3.1,271.57,0,Fast delivery and helpful service. Fast delivery and helpful service.
+C0083,30,43.0,East,Email,100.29,0,4.3,312.78,0,Reliable service and a good selection.
+C0084,18,42.7,West,Referral,126.98,0,4.0,353.14,0,"Very happy with my purchase. Terrible experience, I want a refund."
+C0085,51,20.8,Central,Social,93.94,0,3.5,221.97,0,Reliable service and a good selection. Too expensive for what you get.
+C0086,67,11.3,East,Referral,88.72,0,3.8,261.62,0,"Product is okay, nothing special. The website is confusing and slow."
+C0087,57,9.5,South,Email,49.15,0,2.3,108.55,1,Customer support took too long to respond. Product quality could improve.
+C0088,57,40.1,Central,Email,110.06,0,3.7,370.07,0,"Love the product quality, will order again."
+C0089,28,28.7,East,Email,59.01,1,4.9,202.61,0,Reliable service and a good selection. Excellent experience from start to finish.
+C0090,41,16.3,Central,Referral,69.96,1,3.8,229.29,1,Packaging was neat and delivery was on time. Customer support took too long to respond.
+C0091,26,26.1,West,Search,76.67,1,3.5,247.25,0,Excellent experience from start to finish.
+C0092,46,16.8,South,Social,84.58,1,3.0,216.65,1,Shipping costs were higher than expected.
+C0093,20,15.1,West,Email,53.72,1,3.7,161.26,1,Great prices and the order arrived early.
+C0094,62,24.7,East,Email,65.21,0,3.6,181.59,0,The website is confusing and slow. Reliable service and a good selection.
+C0095,23,8.3,Central,Email,97.79,0,3.6,203.77,1,Prices are similar to other stores.
+C0096,50,16.2,West,Search,77.8,1,2.8,214.01,1,"Love the product quality, will order again. Wrong item was delivered."
+C0097,36,35.0,East,Social,68.86,1,3.5,281.28,0,"Product is okay, nothing special."
+C0098,49,23.3,East,Email,56.55,0,3.9,191.66,0,Product quality could improve. Good value for the money.
+C0099,24,30.4,Central,Email,84.09,0,3.4,235.13,0,Fast delivery and helpful service. Customer support took too long to respond.
+C0100,57,72.0,Central,Search,98.46,1,3.2,429.28,0,Product quality could improve.
+C0101,26,39.3,West,Email,73.98,1,3.1,269.5,1,Very happy with my purchase.
+C0102,22,8.3,Central,Search,95.73,0,3.9,279.03,0,Good value for the money. The app is easy to use and checkout was smooth.
+C0103,60,42.4,East,Search,78.84,0,4.5,292.04,0,The app is easy to use and checkout was smooth.
+C0104,33,11.5,Central,Email,86.23,0,2.4,264.4,1,Fast delivery and helpful service. Great prices and the order arrived early.
+C0105,54,17.7,South,Search,49.43,1,3.7,180.24,0,Helpful staff answered every question. Shipping costs were higher than expected.
+C0106,35,24.9,West,Search,92.96,0,3.4,284.43,0,Good value for the money.
+C0107,18,62.0,East,Social,126.56,0,3.4,419.48,1,Shipping costs were higher than expected.
+C0108,60,25.8,West,Search,72.89,0,5.0,224.14,1,The selection is fine.
+C0109,52,33.6,South,Social,64.1,1,1.3,234.62,1,Shipping costs were higher than expected. Product quality could improve.
+C0110,46,32.3,East,Search,92.35,1,3.5,337.63,1,Fast delivery and helpful service. Customer support took too long to respond.
+C0111,30,27.3,South,Email,118.7,0,3.0,274.18,1,Customer support took too long to respond. Packaging was neat and delivery was on time.
+C0112,43,23.6,West,Social,25.18,1,1.7,84.39,1,The website is confusing and slow.
+C0113,27,31.1,East,Search,102.7,0,3.5,270.77,1,"Terrible experience, I want a refund. I am disappointed with the quality."
+C0114,50,15.5,Central,Email,79.47,0,2.5,194.92,1,The website is confusing and slow. Wrong item was delivered.
+C0115,24,16.2,East,Social,76.2,1,3.2,245.15,1,The item broke after one week. The item broke after one week.
+C0116,35,7.4,Central,Email,106.79,0,2.8,234.86,0,Shipping costs were higher than expected.
+C0117,59,14.7,East,Social,79.85,0,4.0,204.09,1,"Love the product quality, will order again. Packaging was neat and delivery was on time."
+C0118,59,22.3,West,Social,59.21,0,5.0,160.53,1,I have not contacted customer support yet.
+C0119,19,16.7,South,Email,75.59,0,4.7,225.42,1,Great prices and the order arrived early.
+C0120,23,12.0,Central,Email,101.7,1,2.9,264.11,1,Too expensive for what you get.
+C0121,63,43.1,West,Search,104.64,0,4.5,322.26,0,Excellent experience from start to finish. Great prices and the order arrived early.
+C0122,68,72.0,South,Social,66.24,0,4.1,311.57,0,Reliable service and a good selection.
+C0123,51,2.5,South,Referral,85.38,0,3.4,183.71,1,Wrong item was delivered.
+C0124,66,57.2,West,Social,63.87,1,3.4,335.28,0,Good value for the money. Very happy with my purchase.
+C0125,38,71.5,West,Social,78.61,0,2.4,331.47,0,Delivery took about a week. Wrong item was delivered.
+C0126,42,13.5,Central,Search,113.2,0,3.6,296.91,0,Excellent experience from start to finish.
+C0127,67,18.1,East,Social,81.19,1,3.4,277.25,1,The app is easy to use and checkout was smooth. Helpful staff answered every question.
+C0128,53,20.3,West,Email,71.53,1,3.7,248.16,1,Great prices and the order arrived early. Great prices and the order arrived early.
+C0129,57,18.7,South,Social,59.83,1,4.6,208.13,0,Helpful staff answered every question. Very happy with my purchase.
+C0130,22,8.9,East,Referral,69.96,1,3.8,235.75,0,Reliable service and a good selection.
+C0131,33,21.5,Central,Social,76.7,0,3.2,261.89,0,Support never answered my email.
+C0132,55,35.5,Central,Social,108.25,0,4.3,349.26,1,The app is easy to use and checkout was smooth. Very happy with my purchase.
+C0133,52,29.8,Central,Social,87.97,0,4.2,232.65,0,"Checkout kept failing, very frustrating. Excellent experience from start to finish."
+C0134,35,44.9,Central,Email,100.35,1,2.9,297.4,1,Helpful staff answered every question.
+C0135,50,7.6,Central,Social,77.36,0,3.7,189.24,1,Wrong item was delivered. Packaging was neat and delivery was on time.
+C0136,63,33.6,Central,Referral,89.29,0,2.5,225.63,1,Great prices and the order arrived early.
+C0137,18,51.8,West,Email,70.6,1,3.4,308.58,0,Customer support was friendly and quick to help.
+C0138,35,41.4,West,Search,62.53,0,2.7,205.83,1,Delivery took about a week.
+C0139,29,32.6,Central,Search,60.05,1,3.8,248.19,0,Reliable service and a good selection. Excellent experience from start to finish.
+C0140,35,8.1,South,Search,134.47,1,3.4,301.42,0,Easy checkout and great value.
+C0141,43,11.0,East,Referral,71.49,1,3.5,213.96,1,Easy checkout and great value.
+C0142,63,41.4,Central,Email,60.17,1,2.9,263.66,1,Delivery took about a week. Wrong item was delivered.
+C0143,20,32.6,West,Email,85.06,0,3.4,266.63,0,Reliable service and a good selection. Easy checkout and great value.
+C0144,39,48.3,East,Search,94.07,0,5.0,333.13,0,Fast delivery and helpful service.
+C0145,46,36.7,West,Search,75.37,1,5.0,326.91,0,I have not contacted customer support yet.
+C0146,45,10.0,South,Email,59.71,0,2.1,133.81,1,"Love the product quality, will order again. Love the product quality, will order again."
+C0147,44,22.2,Central,Referral,125.31,0,4.0,312.48,0,Helpful staff answered every question.
+C0148,28,19.1,West,Email,80.6,0,3.7,241.96,0,"Terrible experience, I want a refund."
+C0149,30,20.0,East,Email,142.19,0,2.6,330.31,1,Excellent experience from start to finish.
+C0150,43,60.8,Central,Social,113.25,0,2.8,368.58,1,Excellent experience from start to finish. Reliable service and a good selection.
+C0151,52,30.4,South,Search,132.57,0,3.1,326.31,0,Easy checkout and great value.
+C0152,70,6.3,East,Email,58.25,0,3.2,121.22,1,The selection is fine.
+C0153,54,22.9,East,Email,56.67,1,3.3,209.52,1,Prices are similar to other stores.
+C0154,68,38.3,East,Referral,115.95,1,3.6,347.95,1,Helpful staff answered every question.
+C0155,32,64.1,West,Email,79.56,0,3.4,338.81,0,Helpful staff answered every question.
+C0156,38,2.5,West,Referral,65.19,1,3.1,195.42,1,Customer support took too long to respond.
+C0157,62,32.9,West,Email,60.87,0,3.2,173.46,0,Helpful staff answered every question.
+C0158,44,48.6,West,Email,74.14,0,3.9,321.42,1,Delivery took about a week.
+C0159,34,9.9,East,Referral,78.6,0,3.3,217.61,0,Customer support took too long to respond. Easy checkout and great value.
+C0160,38,8.0,Central,Social,104.67,0,2.8,229.59,1,The app is easy to use and checkout was smooth.
+C0161,30,53.9,Central,Search,104.85,0,4.3,327.31,0,Great prices and the order arrived early. Great prices and the order arrived early.
+C0162,68,24.2,West,Social,52.68,1,3.7,253.0,0,Good value for the money. Good value for the money.
+C0163,43,20.7,West,Referral,87.33,0,4.1,192.64,1,Great prices and the order arrived early.
+C0164,42,13.9,East,Email,84.87,1,4.6,241.23,0,The selection is fine. Good value for the money.
+C0165,33,35.6,Central,Search,111.95,0,3.8,330.05,0,Checkout works but has a few extra steps.
+C0166,30,40.1,East,Search,20.0,0,4.6,170.03,1,Great prices and the order arrived early.
+C0167,63,46.9,East,Referral,47.92,0,3.0,199.2,0,"Product is okay, nothing special. Too expensive for what you get."
+C0168,54,5.7,West,Social,99.53,0,3.5,200.25,1,"Product is okay, nothing special."
+C0169,59,37.1,West,Email,42.66,0,2.1,214.51,0,Product quality could improve.
+C0170,68,72.0,East,Referral,89.79,1,2.5,423.17,0,The selection is fine.
+C0171,19,69.7,Central,Search,76.82,1,1.9,291.01,0,Support never answered my email.
+C0172,66,34.4,South,Referral,112.06,0,3.6,326.32,0,The item broke after one week. Customer support was friendly and quick to help.
+C0173,38,72.0,East,Email,77.79,1,3.6,353.01,0,Reliable service and a good selection.
+C0174,31,28.8,West,Email,84.38,0,3.8,284.49,1,The app is easy to use and checkout was smooth.
+C0175,22,39.9,Central,Social,86.84,0,2.7,287.61,0,"Product is okay, nothing special."
+C0176,41,19.2,East,Social,101.53,1,5.0,288.15,0,The app is easy to use and checkout was smooth.
+C0177,51,29.7,Central,Social,73.02,0,3.3,217.2,0,"Delivery took about a week. Checkout kept failing, very frustrating."
+C0178,37,35.6,South,Email,113.7,1,2.8,311.03,0,Excellent experience from start to finish.
+C0179,46,72.0,West,Search,78.07,0,1.6,319.27,0,"Terrible experience, I want a refund."
+C0180,18,65.8,East,Search,45.63,0,3.0,264.91,0,"Love the product quality, will order again."
+C0181,24,35.0,South,Search,67.79,1,3.9,211.02,0,Reliable service and a good selection.
+C0182,49,6.4,East,Search,114.59,0,4.2,189.25,0,Fast delivery and helpful service. Great prices and the order arrived early.
+C0183,67,49.9,West,Social,100.5,0,4.5,304.39,0,"Great prices and the order arrived early. Love the product quality, will order again."
+C0184,39,9.0,East,Email,92.08,1,3.2,262.22,1,I am disappointed with the quality.
+C0185,19,29.2,West,Search,50.59,0,3.0,181.66,0,The order arrived as expected.
+C0186,45,14.2,East,Search,65.64,0,3.2,168.55,1,Product quality could improve.
+C0187,37,7.0,South,Referral,91.2,0,5.0,204.52,1,Packaging was neat and delivery was on time. Very happy with my purchase.
+C0188,26,60.5,South,Social,85.12,1,1.5,346.39,1,Customer support took too long to respond.
+C0189,53,18.4,West,Social,64.33,1,2.4,220.36,1,Delivery took about a week.
+C0190,26,22.8,South,Search,112.17,0,4.4,283.65,1,"Helpful staff answered every question. Love the product quality, will order again."
+C0191,35,22.7,South,Social,92.03,0,4.3,222.32,1,Support never answered my email.
+C0192,49,19.5,East,Search,49.6,0,3.1,132.94,0,"Product is okay, nothing special. The item broke after one week."
+C0193,51,68.0,West,Referral,92.25,1,4.4,375.71,0,The app is easy to use and checkout was smooth.
+C0194,65,9.2,South,Search,108.83,0,4.9,224.02,0,Prices are similar to other stores.
+C0195,58,38.8,Central,Email,130.2,1,4.3,326.65,1,Fast delivery and helpful service. Fast delivery and helpful service.
+C0196,26,31.6,South,Email,48.33,0,3.9,197.88,1,Customer support was friendly and quick to help. Easy checkout and great value.
+C0197,62,11.7,West,Email,82.06,0,4.0,178.8,1,Good value for the money.
+C0198,30,38.0,East,Email,136.88,1,3.6,383.69,1,I have not contacted customer support yet.
+C0199,38,34.2,East,Referral,81.78,0,3.3,243.76,0,I am disappointed with the quality.
+C0200,67,22.3,Central,Referral,86.26,0,3.3,193.15,1,"Love the product quality, will order again."
+C0201,27,4.1,West,Social,53.93,0,4.9,111.52,1,Reliable service and a good selection. Packaging was neat and delivery was on time.
+C0202,67,51.8,Central,Referral,120.3,0,2.4,352.34,1,Good value for the money. Product quality could improve.
+C0203,48,15.5,Central,Search,47.41,1,4.8,173.75,0,Helpful staff answered every question.
+C0204,70,53.2,Central,Social,54.85,1,4.0,250.87,0,Very happy with my purchase. Product quality could improve.
+C0205,62,17.7,South,Search,91.41,0,2.7,247.62,1,Customer support was friendly and quick to help.
+C0206,47,45.0,East,Search,112.51,0,2.0,293.18,0,Excellent experience from start to finish.
+C0207,37,35.7,East,Social,128.52,0,3.3,304.99,0,I am disappointed with the quality.
+C0208,46,17.1,Central,Search,53.27,1,4.9,241.89,1,Very happy with my purchase. Excellent experience from start to finish.
+C0209,61,53.6,South,Search,40.5,0,4.4,259.07,0,Easy checkout and great value.
+C0210,47,4.7,Central,Social,49.79,0,3.0,173.97,1,"Terrible experience, I want a refund."
+C0211,38,72.0,Central,Search,115.12,1,3.7,404.73,0,Easy checkout and great value.
+C0212,27,29.5,East,Email,72.05,0,2.9,219.7,1,Customer support took too long to respond. Very happy with my purchase.
+C0213,45,16.7,West,Email,80.57,0,3.2,205.93,1,Easy checkout and great value.
+C0214,28,38.0,West,Email,119.09,0,4.7,334.9,1,Reliable service and a good selection. Easy checkout and great value.
+C0215,63,62.7,West,Referral,103.98,0,3.2,360.85,0,Fast delivery and helpful service.
+C0216,23,29.6,East,Search,52.32,0,4.8,189.94,0,Helpful staff answered every question. Fast delivery and helpful service.
+C0217,68,20.4,South,Search,75.99,1,3.0,250.36,0,Shipping costs were higher than expected.
+C0218,63,47.3,Central,Email,47.97,0,3.9,193.62,0,Customer support was friendly and quick to help.
+C0219,64,26.3,West,Email,58.39,0,4.0,220.13,0,Packaging was neat and delivery was on time. The item broke after one week.
+C0220,64,42.8,South,Email,70.67,1,2.4,228.59,1,Great prices and the order arrived early. Customer support was friendly and quick to help.
+C0221,45,10.2,Central,Email,108.72,0,2.9,242.36,1,"Love the product quality, will order again. Easy checkout and great value."
+C0222,46,11.7,South,Social,141.66,0,2.5,308.17,1,Support never answered my email.
+C0223,65,20.7,East,Search,60.02,0,5.0,215.12,0,"Love the product quality, will order again."
+C0224,28,38.4,Central,Email,71.68,1,4.4,235.58,0,Helpful staff answered every question. Fast delivery and helpful service.
+C0225,24,17.7,West,Email,57.1,1,2.4,201.77,1,Customer support took too long to respond. Shipping costs were higher than expected.
+C0226,62,25.2,West,Social,96.66,1,3.9,289.58,1,The app is easy to use and checkout was smooth. Reliable service and a good selection.
+C0227,18,57.9,West,Social,87.43,1,2.4,384.1,1,The item broke after one week. The website is confusing and slow.
+C0228,51,7.6,South,Referral,70.44,0,4.0,147.63,1,Reliable service and a good selection. Customer support took too long to respond.
+C0229,41,18.6,East,Email,89.53,0,3.2,249.95,1,Wrong item was delivered.
+C0230,32,6.3,West,Referral,70.06,0,2.7,168.46,1,Checkout works but has a few extra steps. The app is easy to use and checkout was smooth.
+C0231,48,4.5,Central,Search,89.03,1,4.3,230.98,0,The app is easy to use and checkout was smooth.
+C0232,42,24.9,West,Email,87.35,1,2.2,298.58,1,Too expensive for what you get. Shipping costs were higher than expected.
+C0233,44,37.0,Central,Search,95.81,0,5.0,315.16,0,Very happy with my purchase.
+C0234,32,13.3,South,Email,63.32,0,3.9,145.5,1,Easy checkout and great value. Reliable service and a good selection.
+C0235,43,19.1,Central,Social,98.12,0,4.1,247.22,0,Checkout works but has a few extra steps. Great prices and the order arrived early.
+C0236,43,16.7,West,Search,114.37,1,4.5,318.11,1,"Product is okay, nothing special. Customer support was friendly and quick to help."
+C0237,53,48.1,West,Email,95.45,0,3.8,305.1,0,Reliable service and a good selection. The app is easy to use and checkout was smooth.
+C0238,52,11.5,Central,Referral,82.28,0,4.2,210.51,1,Reliable service and a good selection.
+C0239,42,28.6,West,Search,103.49,0,3.1,275.73,0,Checkout works but has a few extra steps. Delivery was late and the box was damaged.
+C0240,64,19.7,South,Referral,97.11,0,2.5,279.49,1,The app is easy to use and checkout was smooth.
+C0241,27,7.4,West,Email,107.64,1,4.3,245.47,1,Fast delivery and helpful service.
+C0242,21,26.7,South,Email,67.4,0,4.0,233.34,1,Checkout works but has a few extra steps. Very happy with my purchase.
+C0243,62,21.9,Central,Social,90.03,0,3.6,253.96,0,Average experience overall.
+C0244,21,71.2,South,Referral,53.17,0,2.9,313.17,0,I have not contacted customer support yet.
+C0245,23,21.7,West,Email,48.14,1,4.2,229.34,1,Prices are similar to other stores. The app is easy to use and checkout was smooth.
+C0246,68,28.8,East,Email,88.34,0,4.2,239.66,1,The app is easy to use and checkout was smooth.
+C0247,67,14.6,Central,Email,106.28,1,2.4,251.76,0,I have not contacted customer support yet.
+C0248,52,58.1,East,Search,117.88,1,3.0,423.78,0,Delivery was late and the box was damaged.
+C0249,43,37.3,South,Referral,90.33,1,2.0,307.5,0,Wrong item was delivered.
+C0250,35,61.3,South,Search,110.36,0,5.0,383.48,0,Easy checkout and great value.
+C0251,67,1.3,South,Search,79.49,0,2.8,181.83,1,"Love the product quality, will order again. The app is easy to use and checkout was smooth."
+C0252,67,23.4,South,Search,91.09,0,2.5,278.86,0,Good value for the money.
+C0253,35,13.9,South,Social,79.14,0,3.8,205.77,1,The app is easy to use and checkout was smooth. Reliable service and a good selection.
+C0254,31,32.1,South,Email,73.02,0,3.5,228.27,0,Good value for the money. Customer support was friendly and quick to help.
+C0255,31,64.1,East,Social,90.27,0,4.4,331.9,0,I have not contacted customer support yet.
+C0256,45,63.5,West,Search,80.87,0,5.0,371.02,0,Fast delivery and helpful service.
+C0257,60,51.8,South,Search,113.79,0,4.8,361.13,0,Reliable service and a good selection.
+C0258,39,31.2,West,Email,96.27,0,2.6,299.64,1,"Support never answered my email. Checkout kept failing, very frustrating."
+C0259,34,72.0,West,Email,88.53,0,2.9,379.63,1,Too expensive for what you get.
+C0260,34,7.0,Central,Referral,98.78,0,2.8,217.91,1,Very happy with my purchase.
+C0261,69,27.2,West,Search,55.8,0,3.7,158.75,0,Fast delivery and helpful service. Customer support took too long to respond.
+C0262,43,28.8,Central,Referral,70.33,1,3.9,268.26,0,Good value for the money. Great prices and the order arrived early.
+C0263,29,41.5,East,Search,104.67,0,3.8,285.86,0,The item broke after one week. Reliable service and a good selection.
+C0264,35,26.1,West,Social,80.56,0,4.8,259.52,0,The order arrived as expected. Good value for the money.
+C0265,65,45.4,South,Search,64.42,0,2.4,285.51,0,"The item broke after one week. Checkout kept failing, very frustrating."
+C0266,36,17.4,Central,Search,147.89,0,3.3,333.76,1,Shipping costs were higher than expected. Reliable service and a good selection.
+C0267,68,25.8,West,Email,97.33,1,3.9,263.77,1,Helpful staff answered every question. Helpful staff answered every question.
+C0268,35,43.5,South,Email,61.91,1,3.3,283.98,0,The website is confusing and slow.
+C0269,52,16.8,West,Email,112.96,0,2.1,276.26,1,Product quality could improve. Excellent experience from start to finish.
+C0270,65,28.9,Central,Social,99.55,1,3.6,273.65,0,The item broke after one week.
+C0271,56,19.9,Central,Search,81.43,1,2.8,240.67,1,The order arrived as expected. Customer support was friendly and quick to help.
+C0272,47,18.7,South,Search,51.61,0,2.1,155.41,0,The item broke after one week. Great prices and the order arrived early.
+C0273,62,47.1,Central,Email,95.92,0,4.7,295.38,0,Packaging was neat and delivery was on time. Fast delivery and helpful service.
+C0274,22,39.5,West,Search,63.59,1,4.2,227.27,0,I have not contacted customer support yet.
+C0275,43,72.0,Central,Social,113.63,0,3.1,415.69,0,Wrong item was delivered.
+C0276,68,31.4,Central,Referral,81.61,0,2.7,214.56,1,Great prices and the order arrived early. Good value for the money.
+C0277,29,15.9,Central,Social,117.24,1,4.2,332.22,1,Reliable service and a good selection.
+C0278,22,24.5,Central,Search,45.64,0,2.5,132.29,1,I am disappointed with the quality. Excellent experience from start to finish.
+C0279,35,39.1,South,Search,103.91,1,2.6,356.69,1,Helpful staff answered every question.
+C0280,48,22.8,Central,Email,61.51,0,4.2,188.53,1,The order arrived as expected. Wrong item was delivered.
+C0281,19,9.8,South,Referral,67.01,0,3.9,178.5,0,Average experience overall.
+C0282,61,36.3,Central,Email,51.6,0,2.8,236.8,1,Support never answered my email.
+C0283,41,14.6,Central,Referral,122.58,0,3.0,288.65,0,Delivery was late and the box was damaged. Helpful staff answered every question.
+C0284,36,10.8,East,Email,48.63,0,4.5,150.0,0,Excellent experience from start to finish.
+C0285,26,21.2,Central,Email,68.66,0,3.4,202.72,0,Too expensive for what you get.
+C0286,54,34.9,East,Email,40.75,1,3.5,211.46,1,Helpful staff answered every question. Great prices and the order arrived early.
+C0287,40,18.3,East,Social,85.18,1,4.6,249.43,0,The app is easy to use and checkout was smooth.
+C0288,70,19.6,South,Social,108.34,1,3.4,252.36,1,Helpful staff answered every question.
+C0289,55,21.5,Central,Referral,90.02,1,4.1,236.69,0,Fast delivery and helpful service.
+C0290,54,72.0,West,Search,105.65,0,3.8,411.15,0,Customer support was friendly and quick to help.
+C0291,41,7.3,South,Social,98.95,0,3.1,187.12,1,Wrong item was delivered.
+C0292,45,58.7,Central,Referral,100.51,1,3.8,347.73,0,Packaging was neat and delivery was on time. Delivery was late and the box was damaged.
+C0293,70,25.8,West,Referral,121.51,0,3.8,311.74,0,Delivery was late and the box was damaged. Customer support was friendly and quick to help.
+C0294,54,72.0,South,Email,58.55,0,2.5,313.35,0,Reliable service and a good selection.
+C0295,68,53.2,Central,Email,82.93,0,2.5,306.81,1,The app is easy to use and checkout was smooth.
+C0296,41,27.9,West,Email,57.13,1,4.6,210.77,1,Excellent experience from start to finish.
+C0297,47,31.1,Central,Referral,133.77,1,3.7,367.5,0,Good value for the money.
+C0298,58,12.7,Central,Search,45.53,0,3.5,125.93,1,"Love the product quality, will order again. Terrible experience, I want a refund."
+C0299,68,36.0,West,Referral,85.11,0,4.8,253.42,0,Reliable service and a good selection.
+C0300,53,37.0,Central,Search,39.41,1,3.5,228.49,0,Too expensive for what you get. Good value for the money.
+C0301,38,49.2,West,Email,74.5,1,3.5,291.46,0,I have not contacted customer support yet.
+C0302,41,36.2,West,Referral,81.84,1,3.4,334.16,1,The app is easy to use and checkout was smooth.
+C0303,52,15.8,West,Social,134.54,1,3.3,308.48,1,Packaging was neat and delivery was on time.
+C0304,49,14.4,East,Email,107.68,0,5.0,252.18,1,Easy checkout and great value.
+C0305,34,12.5,West,Referral,51.91,1,5.0,240.51,0,Great prices and the order arrived early.
+C0306,48,54.9,South,Search,48.33,0,4.6,260.26,0,Reliable service and a good selection. Packaging was neat and delivery was on time.
+C0307,32,11.0,Central,Search,71.79,0,3.8,151.37,0,Customer support took too long to respond.
+C0308,63,42.1,West,Email,20.0,0,2.2,116.59,1,I am disappointed with the quality. Great prices and the order arrived early.
+C0309,28,69.9,West,Social,94.25,0,4.0,398.76,0,Customer support took too long to respond. Good value for the money.
+C0310,41,22.6,Central,Social,34.0,0,2.9,101.55,1,The selection is fine. Customer support was friendly and quick to help.
+C0311,45,52.9,West,Search,57.88,1,5.0,280.66,1,The app is easy to use and checkout was smooth. The app is easy to use and checkout was smooth.
+C0312,40,22.4,Central,Social,91.92,0,3.0,250.21,1,Excellent experience from start to finish.
+C0313,38,13.8,West,Social,20.17,0,4.9,134.08,1,Customer support was friendly and quick to help. Good value for the money.
+C0314,59,30.2,West,Referral,153.61,0,4.2,393.43,0,Prices are similar to other stores. Fast delivery and helpful service.
+C0315,27,4.4,West,Referral,43.24,0,3.3,150.62,0,"Checkout kept failing, very frustrating."
+C0316,37,5.7,West,Social,90.14,0,3.2,246.32,1,Too expensive for what you get.
+C0317,33,37.1,South,Email,85.39,1,4.1,303.28,1,The app is easy to use and checkout was smooth.
+C0318,63,23.1,West,Referral,111.8,0,3.8,273.27,0,Fast delivery and helpful service.
+C0319,31,4.0,East,Search,79.7,1,3.5,210.93,0,The item broke after one week.
+C0320,45,29.6,Central,Search,66.93,0,3.4,176.74,0,The website is confusing and slow. Shipping costs were higher than expected.
+C0321,43,7.9,West,Social,74.14,1,3.9,213.85,1,Great prices and the order arrived early.
+C0322,70,46.1,West,Referral,94.24,0,2.5,311.06,0,I am disappointed with the quality. The website is confusing and slow.
+C0323,33,36.0,Central,Email,86.36,1,2.9,272.58,1,Support never answered my email.
+C0324,27,57.8,Central,Referral,37.12,0,2.1,212.16,0,Delivery was late and the box was damaged.
+C0325,34,5.4,East,Search,39.56,0,3.1,78.39,1,Delivery was late and the box was damaged.
+C0326,64,46.5,Central,Social,84.01,0,2.5,254.81,1,"Customer support took too long to respond. Checkout kept failing, very frustrating."
+C0327,63,42.7,Central,Email,128.58,0,3.3,379.08,1,Average experience overall. The app is easy to use and checkout was smooth.
+C0328,37,5.3,East,Referral,94.81,1,2.5,222.24,1,"Love the product quality, will order again. Easy checkout and great value."
+C0329,26,32.9,West,Email,86.35,0,3.9,317.22,0,Easy checkout and great value.
+C0330,54,3.9,Central,Email,73.92,1,3.1,195.06,1,Support never answered my email. Support never answered my email.
+C0331,53,30.8,East,Search,64.72,0,3.1,192.05,0,The item broke after one week.
+C0332,32,30.2,West,Search,74.53,0,2.7,239.37,1,Very happy with my purchase.
+C0333,55,53.9,South,Social,81.5,0,2.6,283.9,1,Fast delivery and helpful service.
+C0334,68,29.6,Central,Search,45.6,0,3.3,125.54,1,Wrong item was delivered. I am disappointed with the quality.
+C0335,43,17.8,West,Referral,89.68,0,3.3,261.1,1,Helpful staff answered every question.
+C0336,56,72.0,Central,Email,77.69,0,5.0,351.09,0,Prices are similar to other stores.
+C0337,60,19.0,West,Social,94.69,0,2.4,259.8,1,I am disappointed with the quality.
+C0338,34,26.3,West,Email,110.75,1,3.1,326.01,1,Customer support was friendly and quick to help.
+C0339,38,42.2,Central,Email,111.95,0,2.9,308.97,0,I am disappointed with the quality. Great prices and the order arrived early.
+C0340,45,44.5,East,Search,80.36,0,4.0,276.04,0,Good value for the money.
+C0341,51,7.7,East,Referral,91.99,0,4.6,192.43,0,Very happy with my purchase.
+C0342,63,45.3,West,Email,91.56,0,1.6,289.97,1,The order arrived as expected. Shipping costs were higher than expected.
+C0343,62,18.0,Central,Email,96.23,0,2.5,221.45,1,Average experience overall.
+C0344,60,56.5,South,Email,111.7,1,2.0,357.53,0,Fast delivery and helpful service. The website is confusing and slow.
+C0345,23,27.2,West,Search,87.07,0,3.3,254.09,1,Reliable service and a good selection.
+C0346,66,21.7,East,Social,106.85,0,4.1,263.89,1,Great prices and the order arrived early. Wrong item was delivered.
+C0347,29,52.3,East,Search,86.88,0,3.6,365.39,0,The item broke after one week. Shipping costs were higher than expected.
+C0348,63,16.8,South,Referral,73.18,0,3.6,213.27,0,Fast delivery and helpful service.
+C0349,41,32.7,West,Social,71.02,0,3.7,272.13,1,Average experience overall. Product quality could improve.
+C0350,55,17.3,Central,Email,40.19,1,2.8,134.41,1,Helpful staff answered every question. Customer support was friendly and quick to help.
+C0351,44,8.2,Central,Email,75.58,1,3.8,192.15,1,Very happy with my purchase. Very happy with my purchase.
+C0352,55,33.2,Central,Social,89.9,0,4.3,315.56,0,Helpful staff answered every question.
+C0353,55,58.9,East,Search,108.0,0,3.0,360.42,0,The selection is fine. The item broke after one week.
+C0354,31,12.9,East,Search,107.46,1,4.8,272.82,0,Great prices and the order arrived early. Helpful staff answered every question.
+C0355,58,17.6,East,Referral,97.95,0,3.9,252.35,1,Fast delivery and helpful service.
+C0356,38,19.2,West,Email,106.89,0,3.6,244.95,0,Excellent experience from start to finish.
+C0357,51,27.0,West,Social,121.0,1,3.2,297.29,0,Prices are similar to other stores.
+C0358,56,22.7,South,Email,104.64,0,3.9,285.84,0,Great prices and the order arrived early.
+C0359,47,13.5,East,Email,40.61,1,2.5,151.65,1,Great prices and the order arrived early.
+C0360,49,21.0,Central,Email,103.78,1,4.3,293.53,1,Excellent experience from start to finish.
+C0361,45,35.2,East,Email,83.5,0,4.1,296.57,1,I am disappointed with the quality.
+C0362,30,6.8,West,Social,94.58,1,3.7,253.23,1,Reliable service and a good selection.
+C0363,60,27.5,Central,Email,80.77,1,2.5,255.71,1,Great prices and the order arrived early.
+C0364,63,10.4,East,Email,119.0,0,3.3,223.74,1,Checkout works but has a few extra steps. Helpful staff answered every question.
+C0365,38,26.8,Central,Email,146.8,0,3.5,390.24,0,"Checkout kept failing, very frustrating. Checkout kept failing, very frustrating."
+C0366,38,35.2,Central,Email,72.13,0,2.7,215.9,1,Delivery took about a week.
+C0367,26,6.4,East,Email,66.79,0,3.7,137.16,0,Excellent experience from start to finish.
+C0368,59,34.5,East,Email,88.29,0,3.4,271.21,0,The app is easy to use and checkout was smooth. Easy checkout and great value.
+C0369,61,5.5,East,Search,24.42,1,3.7,136.15,1,Customer support took too long to respond. Fast delivery and helpful service.
+C0370,59,11.8,Central,Social,58.86,0,3.6,182.1,1,Packaging was neat and delivery was on time. Easy checkout and great value.
+C0371,18,39.3,East,Email,78.65,0,2.4,237.68,0,Delivery was late and the box was damaged.
+C0372,50,24.9,South,Email,59.13,0,4.6,212.32,1,Excellent experience from start to finish.
+C0373,50,3.1,South,Social,90.59,0,3.4,180.4,1,Great prices and the order arrived early. The app is easy to use and checkout was smooth.
+C0374,55,30.5,South,Email,112.18,1,3.7,300.71,0,Fast delivery and helpful service.
+C0375,32,10.1,East,Email,71.18,1,3.9,164.11,0,"The app is easy to use and checkout was smooth. Love the product quality, will order again."
+C0376,32,22.4,East,Email,108.25,0,4.6,258.11,0,Checkout works but has a few extra steps.
+C0377,53,50.6,West,Social,63.87,0,3.7,194.94,0,The order arrived as expected.
+C0378,61,41.2,Central,Social,115.22,0,4.2,329.56,0,Customer support was friendly and quick to help. Product quality could improve.
+C0379,59,38.8,Central,Social,126.86,1,4.1,363.42,0,Fast delivery and helpful service. Fast delivery and helpful service.
+C0380,60,30.6,Central,Email,70.94,0,4.1,181.79,0,"Checkout kept failing, very frustrating."
+C0381,22,17.2,West,Social,93.19,0,3.3,208.39,1,I am disappointed with the quality. The item broke after one week.
+C0382,36,20.4,West,Social,68.87,0,4.6,242.73,1,Excellent experience from start to finish. Customer support was friendly and quick to help.
+C0383,42,8.1,West,Social,64.91,0,3.9,216.17,0,Packaging was neat and delivery was on time.
+C0384,44,35.6,West,Referral,96.62,0,2.8,300.09,0,"Love the product quality, will order again."
+C0385,56,40.4,West,Social,97.89,0,3.3,247.2,0,Easy checkout and great value.
+C0386,21,14.6,West,Email,78.28,1,1.5,196.64,1,Support never answered my email.
+C0387,57,29.1,South,Search,98.09,0,3.2,304.71,0,Packaging was neat and delivery was on time.
+C0388,44,9.6,South,Email,52.89,0,4.0,140.54,1,Easy checkout and great value. The item broke after one week.
+C0389,48,6.8,East,Search,70.39,0,3.2,199.86,1,I have not contacted customer support yet. Customer support was friendly and quick to help.
+C0390,60,6.2,East,Search,134.95,1,3.4,301.92,1,"Love the product quality, will order again. Great prices and the order arrived early."
+C0391,48,22.9,East,Social,22.26,0,3.3,159.39,0,"The app is easy to use and checkout was smooth. Terrible experience, I want a refund."
+C0392,47,14.2,Central,Email,122.04,0,2.7,231.17,1,"Product is okay, nothing special."
+C0393,50,6.9,East,Email,116.29,1,3.3,256.76,0,The app is easy to use and checkout was smooth. Too expensive for what you get.
+C0394,57,18.5,Central,Email,82.47,0,3.3,205.27,1,"Product is okay, nothing special."
+C0395,39,11.6,East,Email,77.47,0,3.7,234.93,1,Good value for the money. Easy checkout and great value.
+C0396,48,47.5,South,Social,63.7,0,2.5,217.37,0,Delivery took about a week.
+C0397,56,38.2,Central,Social,70.87,0,4.4,266.17,0,Easy checkout and great value.
+C0398,24,64.0,West,Search,93.77,1,3.6,385.51,1,The order arrived as expected.
+C0399,46,66.1,South,Email,91.07,0,2.9,346.23,0,Delivery took about a week.
+C0400,60,21.7,East,Social,75.3,1,2.1,227.02,1,Product quality could improve. Product quality could improve.
+C0401,49,17.5,East,Social,94.91,0,3.8,227.2,0,Average experience overall.
+C0402,24,25.5,Central,Search,64.84,0,3.2,248.16,1,Customer support was friendly and quick to help.
+C0403,55,21.2,South,Social,58.86,1,3.3,210.78,1,Too expensive for what you get.
+C0404,25,6.3,Central,Search,99.95,0,2.5,237.85,1,Easy checkout and great value.
+C0405,22,18.0,South,Search,29.45,0,3.3,131.95,1,Too expensive for what you get.
+C0406,31,22.4,East,Email,27.05,1,3.7,118.82,1,Support never answered my email.
+C0407,45,33.7,East,Email,90.21,1,3.2,235.73,1,I have not contacted customer support yet. The website is confusing and slow.
+C0408,67,64.4,West,Email,79.52,1,3.5,297.51,0,Excellent experience from start to finish. Too expensive for what you get.
+C0409,64,13.3,Central,Email,77.66,0,3.5,191.07,0,"Love the product quality, will order again."
+C0410,18,26.7,West,Search,62.55,0,3.9,248.34,0,Easy checkout and great value. Good value for the money.
+C0411,42,12.6,East,Social,94.87,0,3.6,202.99,1,Customer support was friendly and quick to help.
+C0412,32,14.2,South,Email,104.84,0,3.2,245.21,1,Reliable service and a good selection.
+C0413,40,18.4,Central,Search,96.34,1,2.6,307.63,1,"Love the product quality, will order again. Shipping costs were higher than expected."
+C0414,60,19.3,East,Email,61.58,0,3.9,141.17,0,Helpful staff answered every question.
+C0415,29,10.8,West,Social,56.97,1,4.6,249.4,1,Fast delivery and helpful service. Fast delivery and helpful service.
+C0416,29,35.2,Central,Search,64.05,1,4.1,266.18,0,Easy checkout and great value. Customer support was friendly and quick to help.
+C0417,28,65.4,Central,Social,60.11,0,4.0,321.41,0,Customer support was friendly and quick to help. Too expensive for what you get.
+C0418,37,67.2,Central,Search,81.02,1,2.7,356.85,0,Excellent experience from start to finish. Easy checkout and great value.
+C0419,57,27.5,East,Referral,69.08,1,3.2,289.89,1,Fast delivery and helpful service. I am disappointed with the quality.
+C0420,38,60.5,South,Email,90.07,1,5.0,345.18,1,Prices are similar to other stores. Excellent experience from start to finish.
+C0421,26,16.8,Central,Social,20.0,1,3.5,112.11,1,"Love the product quality, will order again."
+C0422,56,68.5,West,Referral,100.95,0,2.8,368.59,0,Shipping costs were higher than expected. Reliable service and a good selection.
+C0423,39,28.1,East,Search,111.3,1,4.4,311.07,0,Packaging was neat and delivery was on time.
+C0424,32,28.7,East,Social,138.41,0,3.6,347.44,0,Product quality could improve. Product quality could improve.
+C0425,35,27.2,South,Referral,92.45,1,4.3,299.16,0,Packaging was neat and delivery was on time. I am disappointed with the quality.
+C0426,22,27.1,East,Search,101.75,1,3.5,304.79,1,Easy checkout and great value.
+C0427,44,7.7,South,Referral,112.64,1,3.5,296.28,0,Packaging was neat and delivery was on time. Reliable service and a good selection.
+C0428,59,27.1,West,Email,62.45,0,4.4,145.02,0,Checkout works but has a few extra steps. Reliable service and a good selection.
+C0429,43,40.1,West,Search,113.35,0,4.2,297.97,1,Helpful staff answered every question.
+C0430,32,61.4,South,Referral,41.16,0,4.1,292.3,0,I have not contacted customer support yet.
+C0431,56,41.6,East,Social,92.42,0,3.6,316.62,0,I am disappointed with the quality.
+C0432,40,44.2,East,Email,96.61,0,4.4,306.44,0,Great prices and the order arrived early. Very happy with my purchase.
+C0433,58,6.1,Central,Email,111.41,1,1.5,228.41,1,Too expensive for what you get. Excellent experience from start to finish.
+C0434,23,19.1,South,Email,50.49,0,4.8,156.84,0,Checkout works but has a few extra steps.
+C0435,40,12.2,East,Search,58.13,1,4.2,234.74,1,Average experience overall.
+C0436,28,41.4,South,Search,103.71,1,3.2,335.35,0,Wrong item was delivered. Reliable service and a good selection.
+C0437,63,57.0,South,Email,53.97,0,4.1,238.84,0,"Love the product quality, will order again."
+C0438,18,46.4,Central,Email,134.04,0,4.3,378.82,0,Excellent experience from start to finish.
+C0439,46,11.0,South,Email,115.44,0,2.6,253.61,1,The website is confusing and slow. Reliable service and a good selection.
+C0440,60,44.0,East,Search,75.3,1,2.3,309.97,1,Very happy with my purchase.
+C0441,61,63.2,West,Email,43.46,1,3.0,248.76,0,The website is confusing and slow.
+C0442,66,12.3,South,Email,83.0,1,4.0,225.0,1,The app is easy to use and checkout was smooth.
+C0443,57,56.2,Central,Social,72.46,1,4.0,320.49,0,Great prices and the order arrived early.
+C0444,56,5.5,Central,Social,118.5,0,3.2,249.58,1,"Product is okay, nothing special."
+C0445,26,22.8,Central,Search,48.51,1,3.5,229.76,1,Very happy with my purchase.
+C0446,26,12.7,South,Referral,67.13,1,2.8,188.95,1,Average experience overall. Shipping costs were higher than expected.
+C0447,27,38.4,Central,Email,32.75,1,3.1,208.64,0,The item broke after one week. Product quality could improve.
+C0448,25,15.8,East,Email,49.82,0,3.1,144.29,1,I am disappointed with the quality.
+C0449,22,37.9,East,Search,111.33,1,4.1,315.67,1,Average experience overall.
+C0450,33,21.0,South,Email,20.0,0,5.0,120.8,0,Delivery took about a week. Easy checkout and great value.
+C0451,45,35.2,Central,Email,104.31,1,5.0,359.84,0,Great prices and the order arrived early. Easy checkout and great value.
+C0452,50,18.6,West,Search,97.83,0,1.0,259.43,0,The selection is fine.
+C0453,36,11.9,South,Email,78.78,0,3.7,185.32,0,The website is confusing and slow.
+C0454,27,33.4,West,Search,102.83,0,4.5,286.25,0,Wrong item was delivered. Helpful staff answered every question.
+C0455,46,20.7,East,Search,118.24,0,4.0,297.66,1,Easy checkout and great value.
+C0456,56,2.5,West,Email,99.67,0,2.2,185.76,0,"Love the product quality, will order again."
+C0457,41,33.3,East,Email,50.12,0,2.7,178.17,1,Delivery was late and the box was damaged.
+C0458,31,23.8,West,Referral,58.76,0,3.9,236.39,1,Helpful staff answered every question. The item broke after one week.
+C0459,50,46.3,East,Search,104.71,1,4.4,361.74,0,"Product is okay, nothing special."
+C0460,53,19.5,South,Search,73.64,1,4.0,244.54,0,Great prices and the order arrived early.
+C0461,45,27.1,East,Referral,91.71,0,3.0,265.89,0,Delivery was late and the box was damaged.
+C0462,24,18.0,West,Search,79.38,1,3.6,258.13,1,The app is easy to use and checkout was smooth.
+C0463,33,26.7,West,Search,82.13,1,5.0,242.21,0,Very happy with my purchase. Easy checkout and great value.
+C0464,29,43.2,South,Search,59.18,0,3.2,233.92,0,"The app is easy to use and checkout was smooth. Love the product quality, will order again."
+C0465,69,22.0,South,Search,75.08,0,4.1,224.54,0,"Product is okay, nothing special. Helpful staff answered every question."
+C0466,55,27.4,West,Referral,31.3,1,3.6,182.89,1,Customer support was friendly and quick to help.
+C0467,32,19.4,South,Email,73.6,0,4.0,185.3,1,The item broke after one week.
+C0468,39,31.3,South,Email,125.55,0,3.6,298.01,0,Very happy with my purchase. Customer support was friendly and quick to help.
+C0469,32,72.0,West,Social,77.27,0,3.1,342.96,0,The website is confusing and slow. Product quality could improve.
+C0470,53,27.7,South,Search,93.67,0,3.9,262.99,1,Average experience overall.
+C0471,60,15.8,West,Email,72.64,0,4.6,186.81,1,Very happy with my purchase. Easy checkout and great value.
+C0472,33,36.5,Central,Email,68.22,1,4.6,319.31,0,Delivery took about a week. Helpful staff answered every question.
+C0473,54,29.7,South,Email,71.72,0,3.2,214.77,0,Good value for the money.
+C0474,35,15.5,West,Email,78.6,1,4.1,182.09,1,Packaging was neat and delivery was on time. Great prices and the order arrived early.
+C0475,38,72.0,East,Search,53.54,1,3.2,357.5,0,The website is confusing and slow.
+C0476,54,30.8,West,Search,96.83,1,3.4,292.44,1,Packaging was neat and delivery was on time.
+C0477,35,18.3,West,Email,75.89,1,2.8,157.63,0,Too expensive for what you get. Reliable service and a good selection.
+C0478,63,69.2,West,Search,44.99,0,3.3,294.08,0,The app is easy to use and checkout was smooth. Easy checkout and great value.
+C0479,29,30.1,South,Email,52.67,0,3.2,211.06,1,Too expensive for what you get. The website is confusing and slow.
+C0480,42,63.3,Central,Email,111.65,0,4.1,359.42,0,I have not contacted customer support yet. Fast delivery and helpful service.
+C0481,64,18.4,South,Search,88.4,0,2.8,248.17,1,Product quality could improve.
+C0482,56,24.3,Central,Referral,101.45,0,3.6,232.6,0,The selection is fine.
+C0483,26,37.5,South,Referral,61.66,0,3.5,216.44,0,The selection is fine. Customer support took too long to respond.
+C0484,44,20.5,West,Referral,92.26,0,3.5,239.87,0,Good value for the money.
+C0485,18,58.0,East,Email,65.79,1,3.1,300.04,0,"Love the product quality, will order again. Shipping costs were higher than expected."
+C0486,66,22.3,South,Social,86.8,0,3.2,208.2,1,Helpful staff answered every question.
+C0487,25,29.1,South,Email,64.87,1,3.0,250.05,0,Product quality could improve.
+C0488,57,24.2,Central,Social,102.47,0,4.3,246.83,0,Reliable service and a good selection.
+C0489,38,10.8,West,Referral,59.77,0,3.5,185.05,1,Shipping costs were higher than expected. Packaging was neat and delivery was on time.
+C0490,18,26.2,East,Email,66.98,0,4.2,210.35,0,Helpful staff answered every question.
+C0491,43,18.5,South,Search,89.43,1,3.5,254.13,0,Reliable service and a good selection.
+C0492,35,16.3,South,Referral,67.21,1,2.8,192.78,0,"Checkout works but has a few extra steps. Checkout kept failing, very frustrating."
+C0493,32,28.9,East,Social,63.94,0,4.1,201.68,1,I have not contacted customer support yet. Product quality could improve.
+C0494,52,25.2,South,Social,66.76,0,5.0,169.32,0,The selection is fine. Customer support was friendly and quick to help.
+C0495,41,31.5,West,Email,97.1,1,2.3,254.98,1,The order arrived as expected.
+C0496,39,57.2,West,Search,109.68,0,4.6,379.45,0,Fast delivery and helpful service.
+C0497,55,59.2,West,Search,116.58,0,3.8,379.38,0,The app is easy to use and checkout was smooth. Reliable service and a good selection.
+C0498,58,32.2,East,Search,102.67,1,2.9,288.08,1,Delivery took about a week. Helpful staff answered every question.
+C0499,19,10.2,Central,Search,66.16,0,2.6,183.24,1,Checkout works but has a few extra steps. Wrong item was delivered.
+C0500,24,28.2,East,Search,54.32,1,4.1,249.17,0,Great prices and the order arrived early.
+C0501,51,17.6,East,Search,99.73,1,2.1,297.85,1,The website is confusing and slow. The app is easy to use and checkout was smooth.
+C0502,37,9.2,South,Email,82.05,0,3.1,194.31,0,Delivery took about a week. Very happy with my purchase.
+C0503,37,20.2,West,Email,122.72,0,2.7,309.05,1,The order arrived as expected.
+C0504,55,12.9,Central,Social,73.93,0,2.3,168.94,1,Customer support took too long to respond. Customer support took too long to respond.
+C0505,55,11.0,South,Search,113.19,0,3.0,297.14,0,Good value for the money.
+C0506,63,11.7,Central,Referral,81.84,0,3.4,238.84,1,Great prices and the order arrived early.
+C0507,57,72.0,West,Search,104.43,0,3.9,440.46,0,"Terrible experience, I want a refund."
+C0508,44,37.6,Central,Search,69.76,0,3.9,271.09,1,Checkout works but has a few extra steps.
+C0509,35,26.7,East,Social,59.89,0,4.4,207.47,1,Reliable service and a good selection.
+C0510,45,43.6,East,Social,91.77,1,2.4,290.98,1,"Customer support was friendly and quick to help. Terrible experience, I want a refund."
+C0511,50,50.7,East,Search,96.67,1,3.5,344.67,0,Excellent experience from start to finish.
+C0512,19,38.7,South,Email,79.79,0,3.4,229.61,1,The app is easy to use and checkout was smooth. Product quality could improve.
+C0513,69,40.9,Central,Social,48.91,1,3.2,254.5,1,Packaging was neat and delivery was on time. Easy checkout and great value.
+C0514,48,43.7,Central,Social,56.31,0,4.5,298.7,1,"The app is easy to use and checkout was smooth. Love the product quality, will order again."
+C0515,23,33.9,West,Email,79.8,1,3.9,226.5,0,Easy checkout and great value.
+C0516,52,19.0,South,Search,61.1,1,3.6,191.23,0,I am disappointed with the quality.
+C0517,44,54.3,South,Email,111.99,1,4.4,392.57,1,Packaging was neat and delivery was on time. Too expensive for what you get.
+C0518,59,12.2,South,Search,82.86,0,2.5,178.57,0,Shipping costs were higher than expected. Delivery was late and the box was damaged.
+C0519,39,64.6,South,Social,56.08,1,2.6,269.79,0,"Love the product quality, will order again. Fast delivery and helpful service."
+C0520,60,15.9,East,Search,97.91,0,4.3,245.94,0,Helpful staff answered every question.
+C0521,57,32.6,Central,Social,56.23,0,3.4,219.4,1,"Love the product quality, will order again."
+C0522,47,19.7,South,Social,44.97,0,2.8,123.71,1,The item broke after one week.
+C0523,67,36.2,East,Search,35.29,0,4.5,209.52,1,Customer support was friendly and quick to help. Packaging was neat and delivery was on time.
+C0524,31,57.7,West,Social,80.13,1,2.6,289.96,0,"Good value for the money. Love the product quality, will order again."
+C0525,24,32.8,South,Search,66.53,1,3.7,242.88,0,The order arrived as expected. Fast delivery and helpful service.
+C0526,37,33.1,South,Referral,51.41,1,2.6,200.76,1,Very happy with my purchase.
+C0527,33,29.5,Central,Search,111.61,0,3.2,260.05,0,Easy checkout and great value.
+C0528,54,6.7,West,Search,124.71,0,4.4,250.54,1,Fast delivery and helpful service. Great prices and the order arrived early.
+C0529,22,45.2,West,Search,76.11,0,3.7,289.23,1,I have not contacted customer support yet. Good value for the money.
+C0530,21,12.7,South,Search,85.94,0,3.1,242.43,0,Very happy with my purchase. Packaging was neat and delivery was on time.
+C0531,43,50.8,Central,Social,96.7,0,3.8,271.7,0,Wrong item was delivered. Very happy with my purchase.
+C0532,24,27.5,West,Social,50.16,1,2.4,194.78,1,"Product is okay, nothing special. Delivery was late and the box was damaged."
+C0533,53,20.4,West,Email,134.26,0,3.4,269.99,0,Delivery was late and the box was damaged.
+C0534,42,7.3,East,Search,111.27,0,3.6,218.47,0,Product quality could improve.
+C0535,65,22.1,South,Search,144.85,0,3.4,357.83,0,Easy checkout and great value.
+C0536,63,40.7,South,Social,28.21,1,5.0,250.43,0,The app is easy to use and checkout was smooth. Easy checkout and great value.
+C0537,24,10.9,Central,Email,100.58,0,3.1,262.1,0,Product quality could improve.
+C0538,70,31.0,West,Social,116.79,0,2.8,310.17,0,Customer support took too long to respond.
+C0539,60,13.3,West,Search,79.89,0,3.7,229.67,0,Delivery took about a week. Excellent experience from start to finish.
+C0540,34,72.0,East,Search,113.08,0,4.0,419.69,0,Reliable service and a good selection.
+C0541,50,31.4,West,Referral,98.59,0,3.9,279.33,0,Customer support was friendly and quick to help.
+C0542,24,32.3,Central,Email,75.08,0,2.9,225.71,1,Product quality could improve.
+C0543,48,18.8,Central,Email,71.05,0,4.0,231.09,0,"Love the product quality, will order again."
+C0544,32,53.4,Central,Email,121.08,1,4.0,373.52,0,Delivery took about a week.
+C0545,53,17.4,Central,Search,150.23,0,3.6,334.73,1,Delivery took about a week. Support never answered my email.
+C0546,21,1.1,Central,Referral,92.49,1,2.2,197.25,1,"Checkout kept failing, very frustrating. The website is confusing and slow."
+C0547,20,28.9,West,Search,93.03,0,3.2,279.01,0,Great prices and the order arrived early. Customer support took too long to respond.
+C0548,21,28.5,East,Social,77.14,0,3.8,203.62,0,Average experience overall. Product quality could improve.
+C0549,67,41.3,East,Email,114.79,1,4.1,356.34,0,Packaging was neat and delivery was on time.
+C0550,26,12.2,South,Email,50.17,0,3.8,170.76,0,Shipping costs were higher than expected. Fast delivery and helpful service.
+C0551,27,43.9,East,Email,74.06,1,3.4,266.99,1,Excellent experience from start to finish.
+C0552,47,48.7,Central,Search,71.72,1,2.9,302.94,0,Customer support was friendly and quick to help.
+C0553,57,72.0,Central,Social,20.0,1,4.2,265.66,1,Customer support was friendly and quick to help. Very happy with my purchase.
+C0554,69,42.1,South,Email,65.54,0,1.5,182.5,1,The item broke after one week.
+C0555,39,33.4,East,Social,109.22,0,2.3,309.25,1,I am disappointed with the quality. Easy checkout and great value.
+C0556,31,43.1,South,Referral,48.22,0,3.6,197.05,1,"Product is okay, nothing special."
+C0557,23,54.4,South,Email,69.43,1,3.9,288.66,0,Reliable service and a good selection. Customer support was friendly and quick to help.
+C0558,69,42.7,Central,Search,81.42,1,3.3,285.41,1,The order arrived as expected. I am disappointed with the quality.
+C0559,54,41.6,Central,Search,99.43,0,3.1,320.21,0,"Love the product quality, will order again."
+C0560,34,27.4,Central,Email,74.03,1,2.2,212.09,1,"Checkout kept failing, very frustrating. Customer support took too long to respond."
+C0561,42,48.5,Central,Email,74.38,0,4.8,246.64,0,Customer support was friendly and quick to help. Excellent experience from start to finish.
+C0562,52,15.3,Central,Search,36.84,1,3.2,159.53,0,"Love the product quality, will order again."
+C0563,52,25.8,West,Search,91.77,1,5.0,251.64,0,Packaging was neat and delivery was on time. Packaging was neat and delivery was on time.
+C0564,38,12.0,West,Social,114.82,0,4.2,245.83,1,Packaging was neat and delivery was on time. Helpful staff answered every question.
+C0565,55,22.4,South,Search,73.62,0,3.4,198.82,0,"Love the product quality, will order again."
+C0566,28,15.2,East,Email,58.4,0,3.5,138.96,1,"Product is okay, nothing special. The app is easy to use and checkout was smooth."
+C0567,20,32.7,South,Search,42.83,1,2.8,222.14,1,Too expensive for what you get.
+C0568,19,31.9,Central,Search,93.31,1,1.9,267.15,0,Shipping costs were higher than expected. Shipping costs were higher than expected.
+C0569,61,12.4,East,Search,98.42,0,4.2,243.8,0,Reliable service and a good selection.
+C0570,39,24.7,Central,Search,76.58,1,4.4,228.39,0,Very happy with my purchase.
+C0571,29,7.3,South,Search,92.89,0,4.5,220.72,1,The selection is fine. Great prices and the order arrived early.
+C0572,57,36.1,West,Search,61.94,1,5.0,267.11,0,Customer support was friendly and quick to help.
+C0573,42,15.3,South,Email,91.82,1,3.9,241.28,1,The app is easy to use and checkout was smooth.
+C0574,40,26.9,Central,Social,118.42,0,3.8,316.67,1,The selection is fine. The item broke after one week.
+C0575,67,58.7,East,Social,71.83,0,3.7,288.36,0,Support never answered my email.
+C0576,33,72.0,East,Referral,91.4,1,3.6,378.09,0,Packaging was neat and delivery was on time. The app is easy to use and checkout was smooth.
+C0577,22,43.3,West,Email,94.54,0,2.6,248.97,1,"The item broke after one week. Love the product quality, will order again."
+C0578,36,10.2,South,Search,95.08,0,2.5,229.41,1,Helpful staff answered every question.
+C0579,53,20.0,South,Email,76.81,1,3.0,232.16,0,Average experience overall.
+C0580,23,33.9,South,Social,92.23,0,4.3,347.19,1,Customer support was friendly and quick to help.
+C0581,40,16.7,East,Referral,58.96,0,3.5,197.21,1,"Love the product quality, will order again."
+C0582,34,59.4,West,Search,47.07,1,2.3,328.04,0,"The item broke after one week. Terrible experience, I want a refund."
+C0583,57,17.3,West,Social,75.16,0,3.0,194.6,1,Prices are similar to other stores.
+C0584,48,30.8,East,Email,78.92,1,3.6,225.43,0,I am disappointed with the quality. Wrong item was delivered.
+C0585,22,45.3,Central,Search,81.56,0,4.7,272.98,0,Very happy with my purchase.
+C0586,48,45.6,West,Email,70.76,0,4.6,224.43,0,Excellent experience from start to finish.
+C0587,38,55.2,East,Referral,87.02,0,3.1,365.23,0,Shipping costs were higher than expected.
+C0588,54,28.9,East,Email,73.99,1,4.0,255.96,1,Customer support was friendly and quick to help.
+C0589,18,24.4,Central,Social,68.82,0,3.1,232.52,0,Great prices and the order arrived early.
+C0590,29,14.0,East,Search,66.58,0,4.9,233.19,1,Helpful staff answered every question. Fast delivery and helpful service.
+C0591,57,9.0,South,Search,81.07,0,2.5,210.0,1,The website is confusing and slow.
+C0592,64,32.8,Central,Email,87.18,1,4.3,312.32,0,Excellent experience from start to finish.
+C0593,70,72.0,South,Search,69.75,0,4.5,325.34,0,Good value for the money.
+C0594,40,40.6,Central,Email,78.04,1,4.0,305.77,1,"Love the product quality, will order again. Good value for the money."
+C0595,29,13.1,South,Email,45.99,1,2.9,150.8,1,"Product is okay, nothing special. Too expensive for what you get."
+C0596,37,14.1,South,Email,83.87,0,3.3,213.49,1,"Love the product quality, will order again."
+C0597,68,8.4,Central,Referral,81.6,0,3.8,203.85,0,Easy checkout and great value.
+C0598,22,72.0,East,Email,105.78,0,1.4,356.31,0,Support never answered my email. Product quality could improve.
+C0599,46,18.2,East,Referral,83.09,0,2.8,214.58,0,"Checkout kept failing, very frustrating. Very happy with my purchase."
+C0600,67,37.7,Central,Referral,87.82,0,3.9,250.1,0,Helpful staff answered every question.

@@ -1,0 +1,8 @@
+# White background, black lettering, gold trim
+[theme]
+base = "light"
+primaryColor = "#C9A227"             # gold accent (tabs, sliders, checkboxes, focus rings)
+backgroundColor = "#FFFFFF"          # white page
+secondaryBackgroundColor = "#FFFFFF" # white sidebar, inputs and panels (gold borders added in app.py)
+textColor = "#000000"                # black lettering
+font = "monospace"

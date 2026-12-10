@@ -1,0 +1,11 @@
+# Exact versions the app was tested with (keeps the hosted app identical to the local one)
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+statsmodels==0.15.0
+vaderSentiment==3.3.2
+matplotlib==3.11.2
+openpyxl==3.1.5
+openai==3.66.0

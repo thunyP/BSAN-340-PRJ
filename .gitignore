@@ -1,0 +1,11 @@
+# Secrets - never publish the OpenAI key
+.env
+.streamlit/secrets.toml
+
+# Local tooling and caches
+.claude/
+.idea/
+.venv/
+__pycache__/
+*.pyc
+~$*
