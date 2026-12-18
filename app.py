@@ -63,9 +63,6 @@ with st.sidebar:
     st.markdown('<p style="color:#000;font-size:0.8rem;margin-bottom:1rem">Demo rows are simulated for teaching; they are not real customer records.</p>',unsafe_allow_html=True)
     st.header("2 · Frame the question")
     question=st.text_area("What decision or question are you exploring?",value="What factors are associated with sales, and which customers may churn?",height=90)
-    st.header("Optional AI assistant")
-    api_key=st.text_input("OpenAI API key (optional)",type="password",help="Used only for the explainer. The analysis tools work without a key.")
-    if not api_key and agent.configured_api_key(): st.caption("✓ An API key is already configured for the AI assistant.")
 
 if df.empty:
     st.info("Upload a CSV/Excel file or turn on the demo dataset to begin.")
@@ -360,7 +357,7 @@ with text_tab:
 
 with assistant_tab:
     st.subheader("Ask about your question and current evidence")
-    st.caption("Computed analyses run locally. Add an API key in the sidebar only if you want free-form AI explanations.")
+    st.caption("Computed analyses run locally. The AI assistant explains those results in plain language.")
     if "messages" not in st.session_state: st.session_state.messages=[]
     for msg in st.session_state.messages:
         with st.chat_message(msg["role"]): st.write(msg["content"])
@@ -374,5 +371,5 @@ with assistant_tab:
             r=st.session_state.logistic_result; context+=f" Logistic metrics {r['metrics']}; coefficients {r['coefficients'].head(12).to_dict(orient='records')}."
         if st.session_state.get("selection_result"):
             r=st.session_state.selection_result; context+=f" Variable selection ({r['method']}, {r['sel']['criterion']}) for {r['target']}: kept {r['sel']['selected']}, dropped {r['sel']['dropped']}; LASSO kept {r['lasso']['selected']}; cross-validation {r['cv'].to_dict(orient='records')}."
-        answer=agent.run_agent(prompt,st.session_state.messages[:-1],df,context,api_key or None)
+        answer=agent.run_agent(prompt,st.session_state.messages[:-1],df,context)
         st.session_state.messages.append({"role":"assistant","content":answer}); st.rerun()

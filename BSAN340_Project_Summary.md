@@ -70,7 +70,7 @@ Open the app link (or run `streamlit run app.py` locally after `pip install -r r
 4. Fit the model in the **Linear model** or **Logistic model** tab.
 5. Ask the **Copilot** to help interpret the results.
 
-The AI assistant uses an OpenAI API key stored in the app's secrets settings (or typed into the sidebar). All other features work without a key.
+The AI assistant uses an OpenAI API key stored in the app's secrets settings. All other features work without a key.
 
 ## 5. Limitations
 

@@ -10,7 +10,7 @@ A Streamlit business analytics toolbox built around the BSAN 340 project guide. 
 4. Run `pip install -r requirements.txt`.
 5. Run `streamlit run app.py` and open the local address printed in the terminal.
 
-The included `demo_customers.csv` is synthetic and can be used without an API key. CSV and Excel upload are supported. Core analysis is local. An OpenAI API key is optional and is used only for free-form explanations; set `OPENAI_API_KEY` in the environment, in Streamlit secrets (`.streamlit/secrets.toml` locally, or the app's Secrets settings on Streamlit Community Cloud), or enter it in the sidebar. The key is not written to project files.
+The included `demo_customers.csv` is synthetic and can be used without an API key. CSV and Excel upload are supported. Core analysis is local. An OpenAI API key is optional and is used only for free-form explanations; set `OPENAI_API_KEY` in the environment, in Streamlit secrets (`.streamlit/secrets.toml` locally, or the app's Secrets settings on Streamlit Community Cloud). The key is not written to project files.
 
 ## Demo questions
 
